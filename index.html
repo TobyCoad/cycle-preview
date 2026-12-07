@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- The web version, tried in a browser or from the home screen before there is an app to
+         install. It is published under /cycle-preview (see experiments.baseUrl in app.json), so
+         the links below carry that path. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover" />
+    <title>Cycle</title>
+    <link rel="manifest" href="/cycle-preview/manifest.json" />
+    <link rel="apple-touch-icon" href="/cycle-preview/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Cycle new" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <meta name="robots" content="noindex" />
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+        background: #ffffff;
+        -webkit-tap-highlight-color: transparent;
+        -webkit-text-size-adjust: 100%;
+        touch-action: manipulation;
+      }
+      /* These styles make the root element full-height. From the home screen the page runs to
+         the foot of the glass: keep the tab bar clear of the home indicator. */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+        box-sizing: border-box;
+        padding-bottom: env(safe-area-inset-bottom);
+      }
+    </style>
+  <link rel="icon" href="/cycle-preview/favicon.ico"/></head>
+
+  <body>
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script src="/cycle-preview/_expo/static/js/web/__expo-metro-runtime-58e8f654586b3f72ac39054d221562bd.js" defer></script><script src="/cycle-preview/_expo/static/js/web/__common-7a59d70a45444e0ca5776c455b9dafb7.js" defer></script><script src="/cycle-preview/_expo/static/js/web/entry-c7d426093b999166f2ddada00da75d2a.js" defer></script>
+</body>
+</html>

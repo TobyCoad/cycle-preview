@@ -1,0 +1,14 @@
+{
+  "name": "Cycle (new)",
+  "short_name": "Cycle new",
+  "start_url": "/cycle-preview/",
+  "scope": "/cycle-preview/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    { "src": "/cycle-preview/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/cycle-preview/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
